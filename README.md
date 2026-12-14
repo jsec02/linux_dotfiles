@@ -123,8 +123,6 @@ dotfiles
 ├── redshift
 │   └── redshift.conf
 ├── sqlite
-├── ssh
-│   └── config
 ├── yazi
 │   └── theme.toml
 ├── zellij
@@ -133,6 +131,6 @@ dotfiles
 │       └── astrodark.kdl
 └── zsh
 
-31 directories, 75 files
+30 directories, 74 files
 ```
 <!-- PROJECT_STRUCTURE_END -->
