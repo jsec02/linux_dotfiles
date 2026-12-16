@@ -1,0 +1,31 @@
+[general]
+import = [
+    "/home/master/.config/alacritty/themes/astrodark.toml"
+]
+
+[window]
+dimensions = { columns = 160, lines = 38 }
+
+padding = { x = 8, y = 8 }
+
+[cursor]
+style = { blinking = "Never" }
+
+[font]
+size = 13.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style = "Bold Italic"
