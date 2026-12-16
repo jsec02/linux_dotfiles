@@ -244,20 +244,15 @@ ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=244'
 
 # ================================= ZSH-VI-MODE ==================================
 
+# zsh-vi-mode doesn't recognize vte-256color (set for zellij undercurls),
+# so have it use xterm cursor codes. Must be set before the plugin loads.
+[[ "$TERM" == "vte-256color" ]] && ZVM_TERM=xterm-256color
+
+# Blinking block in normal mode, blinking beam in insert
+zvm_config() {
+  ZVM_NORMAL_MODE_CURSOR=$ZVM_CURSOR_BLINKING_BLOCK
+  ZVM_INSERT_MODE_CURSOR=$ZVM_CURSOR_BLINKING_BEAM
+}
+
 zinit ice depth=1
 zinit light jeffreytse/zsh-vi-mode
-
-# If TERM is vte-256color, override cursor shape since it blocks zsh-vi-mode's sequences
-# TERM may be set to vte-256color to make undercurls work in zellij
-if [[ "$TERM" == "vte-256color" ]]; then
-    zvm_after_select_vi_mode() {
-      case $ZVM_MODE in
-        $ZVM_MODE_NORMAL)
-          echo -ne '\e[1 q' # block cursor
-        ;;
-        $ZVM_MODE_INSERT)
-          echo -ne '\e[5 q' # beam cursor
-        ;;
-      esac
-    }
-fi
