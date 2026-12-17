@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "keybinds": {
+    "leader": "space",
+    "session.child.first": "<leader>down",
+    "prompt.history.previous": "none",
+    "prompt.history.next": "none",
+    "session.half.page.up": "up",
+    "session.half.page.down": "down"
+  },
+  "plugins": [
+    {
+      "package": "vimcode@git+https://github.com/oribarilan/vimcode.git#v0.19.2",
+      "options": {
+        "modeIndicator": "none",
+        "experimentalV2Leader": "space"
+      }
+    }
+  ],
+  "theme": {
+    "name": "astrodark",
+    "mode": "dark"
+  },
+  "session": {
+    "sidebar": "hide",
+    "permissions": "prompt",
+    "markdown": "rendered",
+    "scrollbar": false
+  },
+  "tabs": {
+    "mode": "off",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "animations": true
+}
