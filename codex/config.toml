@@ -1,0 +1,7 @@
+sandbox_mode = "read-only"
+
+[tui]
+vim_mode_default = true
+screen_reader_detection_done = true
+status_line = ["model", "current-dir", "permissions"]
+status_line_use_colors = true
