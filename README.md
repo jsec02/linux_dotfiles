@@ -11,12 +11,12 @@ Personal dotfiles and configuration management for my linux machines
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
 Lua                             56            364            401           2581
+JSON                             7              0              0            525
 TOML                            10            123            325            391
-JSON                             3              0              0            248
-Markdown                         2              9              4            149
+Markdown                         2              9              4            151
 Bourne Shell                     1              0              0             22
 -------------------------------------------------------------------------------
-SUM:                            72            496            730           3391
+SUM:                            76            496            730           3670
 -------------------------------------------------------------------------------
 ```
 <!-- CODE_STATISTICS_END -->
@@ -125,6 +125,12 @@ dotfiles
 │   └── spell
 │       ├── en.utf-8.add
 │       └── en.utf-8.add.spl
+├── opencode
+│   ├── cli.json
+│   ├── opencode.json
+│   ├── service.json
+│   └── themes
+│       └── astrodark.json
 ├── README.md
 ├── redshift
 │   └── redshift.conf
@@ -137,6 +143,6 @@ dotfiles
 │       └── astrodark.kdl
 └── zsh
 
-33 directories, 77 files
+35 directories, 81 files
 ```
 <!-- PROJECT_STRUCTURE_END -->
