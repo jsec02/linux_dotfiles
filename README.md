@@ -11,12 +11,12 @@ Personal dotfiles and configuration management for my linux machines
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
 Lua                             56            364            401           2581
-TOML                             7            110            321            335
+TOML                             9            122            325            385
 JSON                             3              0              0            248
 Markdown                         2              9              4            145
 Bourne Shell                     1              0              0             22
 -------------------------------------------------------------------------------
-SUM:                            69            483            726           3331
+SUM:                            71            495            730           3381
 -------------------------------------------------------------------------------
 ```
 <!-- CODE_STATISTICS_END -->
@@ -27,6 +27,10 @@ SUM:                            69            483            726           3331
 
 ```
 dotfiles
+├── alacritty
+│   ├── alacritty.toml
+│   └── themes
+│       └── astrodark.toml
 ├── atuin
 │   └── config.toml
 ├── direnv
@@ -131,6 +135,6 @@ dotfiles
 │       └── astrodark.kdl
 └── zsh
 
-30 directories, 74 files
+32 directories, 76 files
 ```
 <!-- PROJECT_STRUCTURE_END -->
