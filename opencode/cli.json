@@ -15,7 +15,7 @@
     "mode": "dark"
   },
   "session": {
-    "sidebar": "hide",
+    "sidebar": "auto",
     "permissions": "prompt",
     "markdown": "rendered",
     "scrollbar": false
