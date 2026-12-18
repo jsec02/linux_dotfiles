@@ -1,14 +1,12 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
-  "keybinds": {
-    "leader": "space"
-  },
   "plugins": [
     {
-      "package": "vimcode@git+https://github.com/oribarilan/vimcode.git#v0.19.2",
+      "package": "@leohenon/opencode-vim-plugin",
       "options": {
-        "modeIndicator": "none",
-        "experimentalV2Leader": "space"
+        "indicator": false,
+        "vim_enter_submit": true,
+        "vim_insert_after_submit": true
       }
     }
   ],
